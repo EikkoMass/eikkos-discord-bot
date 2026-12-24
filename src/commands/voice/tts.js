@@ -179,7 +179,7 @@ async function leave(client, interaction) {
 
 async function play(voice, message, guildId, channel, locale) {
   const player = useMainPlayer();
-  console.log("play");
+  // console.log("play");
   player.play(voice, `tts:${message}`, {
     nodeOptions: {
       metadata: {

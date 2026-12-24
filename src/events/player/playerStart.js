@@ -89,7 +89,7 @@ export default {
       });
 
       if (trackAnalytics) {
-        trackAnalytics.amount += 1;
+        trackAnalytics.amount++;
         trackAnalytics.lastPlayed = new Date();
         trackAnalytics.lastUser = track.requestedBy.id;
       } else {
