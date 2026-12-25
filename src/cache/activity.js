@@ -6,7 +6,7 @@ let defaultActivity = {
   name: "Evt",
   state: "lmfao",
   type: ActivityType.Streaming,
-  url: "https://www.youtube.com/watch?v=0l_GFQvISEM",
+  url: "https://www.youtube.com/watch?v=8Q94C9FRRpM",
 };
 
 let activity = defaultActivity;
